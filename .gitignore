@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+
+# Terraform variables (if you have any with secrets)
+*.tfvars
+
+# Other common ignores
+*.log
+.DS_Store
